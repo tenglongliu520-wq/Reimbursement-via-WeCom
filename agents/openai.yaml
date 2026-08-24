@@ -1,0 +1,4 @@
+interface:
+  display_name: "企业微信自动报销"
+  short_description: "读取发票与支付凭证，自动填写并提交企业微信报销申请"
+  default_prompt: "使用 $wecom-submit-reimbursement 根据提供的发票和支付凭证填写企业微信报销申请。"
